@@ -1,0 +1,16 @@
+product_id,product_name,category,unit_price,unit_cost
+1,Merino Wool Crewneck,Apparel,98.0,38.0
+2,Stretch Chino Pants,Apparel,78.0,29.0
+3,Waterproof Rain Shell,Apparel,145.0,58.0
+4,Organic Cotton Hoodie,Apparel,84.0,31.0
+5,Noise-Canceling Earbuds,Electronics,129.0,56.0
+6,Portable USB-C Power Bank,Electronics,54.0,21.0
+7,Smart Desk Lamp,Electronics,72.0,28.0
+8,Mechanical Mini Keyboard,Electronics,115.0,49.0
+9,Ceramic Pour-Over Set,Home Goods,64.0,22.0
+10,Linen Throw Blanket,Home Goods,88.0,32.0
+11,Cast Iron Skillet 10in,Home Goods,68.0,25.0
+12,Bamboo Organizer Tray,Home Goods,39.0,13.0
+13,Insulated Travel Bottle,Accessories,36.0,12.0
+14,Canvas Commuter Backpack,Accessories,92.0,34.0
+15,Leather Card Wallet,Accessories,48.0,16.0

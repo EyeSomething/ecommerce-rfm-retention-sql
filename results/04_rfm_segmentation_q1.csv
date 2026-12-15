@@ -1,0 +1,6 @@
+rfm_segment,customers,customer_share_pct,avg_recency_days,avg_orders,avg_spend,segment_net_revenue,revenue_share_pct
+Champions,541,30.7,36.4,3.43,477.36,258253.0,55.58
+Loyal Customers,335,19.01,175.8,2.46,289.01,96817.0,20.84
+At Risk,305,17.31,248.3,1.05,188.35,57446.0,12.36
+Promising / New,263,14.93,82.1,1.1,118.63,31201.0,6.72
+Hibernating,318,18.05,246.7,1.05,65.75,20909.0,4.5

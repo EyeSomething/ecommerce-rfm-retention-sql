@@ -1,0 +1,1801 @@
+customer_id,signup_date,region,acquisition_channel
+1,2025-10-13,West,Paid Social
+2,2025-03-02,Midwest,Referral
+3,2025-10-28,West,Email
+4,2025-07-04,West,Organic Search
+5,2025-10-29,Northeast,Paid Search
+6,2025-03-14,South,Paid Social
+7,2025-09-17,Northeast,Email
+8,2025-11-17,West,Organic Search
+9,2025-01-28,Midwest,Paid Search
+10,2025-09-23,West,Paid Social
+11,2025-06-12,West,Organic Search
+12,2025-08-03,South,Paid Search
+13,2025-03-06,South,Referral
+14,2025-02-27,West,Email
+15,2025-04-23,West,Organic Search
+16,2025-04-15,Northeast,Email
+17,2025-02-23,Midwest,Paid Search
+18,2025-01-31,Northeast,Referral
+19,2025-10-18,South,Paid Search
+20,2025-09-21,Northeast,Referral
+21,2025-01-05,South,Paid Search
+22,2025-06-29,South,Paid Search
+23,2025-09-30,South,Email
+24,2025-04-01,South,Email
+25,2025-06-23,Northeast,Organic Search
+26,2025-01-26,Northeast,Paid Search
+27,2025-02-23,South,Email
+28,2025-02-21,West,Paid Social
+29,2025-08-11,Northeast,Paid Search
+30,2025-08-04,Midwest,Email
+31,2025-04-12,South,Paid Social
+32,2025-04-05,West,Organic Search
+33,2025-11-05,Northeast,Referral
+34,2025-03-16,West,Organic Search
+35,2025-01-09,West,Paid Social
+36,2025-09-29,West,Email
+37,2025-08-16,West,Referral
+38,2025-02-08,Midwest,Paid Search
+39,2025-08-21,Midwest,Email
+40,2025-09-23,Midwest,Organic Search
+41,2025-05-16,Midwest,Paid Social
+42,2025-08-17,South,Paid Social
+43,2025-01-03,West,Paid Search
+44,2025-10-26,Northeast,Email
+45,2025-01-04,West,Email
+46,2025-11-08,South,Paid Search
+47,2025-07-21,Midwest,Paid Search
+48,2025-05-24,West,Referral
+49,2025-05-20,West,Paid Search
+50,2025-03-23,Northeast,Organic Search
+51,2025-07-04,South,Referral
+52,2025-07-22,Midwest,Referral
+53,2025-01-23,West,Referral
+54,2025-03-12,West,Paid Search
+55,2025-11-06,Northeast,Organic Search
+56,2025-07-30,South,Organic Search
+57,2025-11-06,Northeast,Email
+58,2025-03-08,West,Organic Search
+59,2025-11-08,South,Organic Search
+60,2025-01-23,South,Paid Search
+61,2025-01-18,West,Paid Search
+62,2025-07-08,Northeast,Organic Search
+63,2025-10-31,West,Paid Search
+64,2025-10-04,South,Organic Search
+65,2025-05-03,West,Paid Search
+66,2025-05-23,Northeast,Email
+67,2025-03-28,Midwest,Paid Search
+68,2025-03-09,West,Paid Social
+69,2025-07-28,Midwest,Organic Search
+70,2025-04-07,West,Paid Search
+71,2025-02-27,Northeast,Email
+72,2025-07-21,West,Email
+73,2025-11-05,Northeast,Organic Search
+74,2025-06-27,West,Email
+75,2025-04-26,Midwest,Paid Social
+76,2025-09-12,South,Email
+77,2025-05-02,West,Paid Social
+78,2025-03-03,West,Referral
+79,2025-08-26,Northeast,Organic Search
+80,2025-09-18,South,Organic Search
+81,2025-10-29,West,Paid Social
+82,2025-02-28,Midwest,Organic Search
+83,2025-08-28,West,Referral
+84,2025-07-16,Northeast,Paid Search
+85,2025-04-15,South,Email
+86,2025-09-06,Midwest,Email
+87,2025-03-18,West,Organic Search
+88,2025-02-26,South,Referral
+89,2025-11-17,South,Referral
+90,2025-08-19,South,Referral
+91,2025-07-12,South,Email
+92,2025-09-14,South,Paid Search
+93,2025-02-23,West,Organic Search
+94,2025-06-13,Northeast,Paid Social
+95,2025-03-07,West,Referral
+96,2025-04-19,West,Paid Social
+97,2025-09-13,Northeast,Organic Search
+98,2025-04-06,West,Paid Social
+99,2025-07-17,Midwest,Organic Search
+100,2025-09-10,West,Paid Search
+101,2025-10-15,South,Organic Search
+102,2025-03-20,South,Organic Search
+103,2025-04-25,West,Paid Search
+104,2025-10-10,West,Referral
+105,2025-09-20,South,Paid Search
+106,2025-08-16,Midwest,Paid Search
+107,2025-04-07,South,Organic Search
+108,2025-07-11,Northeast,Email
+109,2025-08-10,South,Referral
+110,2025-02-20,Midwest,Paid Search
+111,2025-08-14,Midwest,Organic Search
+112,2025-04-27,Northeast,Paid Search
+113,2025-06-23,South,Email
+114,2025-02-12,Northeast,Organic Search
+115,2025-10-05,West,Email
+116,2025-04-29,West,Paid Search
+117,2025-02-27,West,Paid Search
+118,2025-09-04,West,Referral
+119,2025-08-27,Northeast,Paid Search
+120,2025-10-19,Northeast,Organic Search
+121,2025-04-25,West,Email
+122,2025-01-17,South,Email
+123,2025-10-05,Northeast,Organic Search
+124,2025-05-17,West,Paid Search
+125,2025-05-02,Northeast,Paid Social
+126,2025-05-07,West,Paid Social
+127,2025-05-26,Northeast,Referral
+128,2025-10-19,West,Paid Search
+129,2025-07-26,South,Email
+130,2025-07-18,Northeast,Email
+131,2025-06-20,Northeast,Email
+132,2025-06-03,Midwest,Paid Social
+133,2025-08-09,Midwest,Referral
+134,2025-11-11,Northeast,Paid Search
+135,2025-06-30,Northeast,Referral
+136,2025-02-22,Midwest,Organic Search
+137,2025-05-07,South,Paid Social
+138,2025-09-17,Northeast,Referral
+139,2025-04-11,Northeast,Organic Search
+140,2025-03-16,Midwest,Paid Search
+141,2025-05-30,West,Email
+142,2025-03-17,West,Organic Search
+143,2025-11-06,West,Referral
+144,2025-10-03,West,Paid Search
+145,2025-03-12,West,Paid Search
+146,2025-02-19,West,Email
+147,2025-06-21,West,Organic Search
+148,2025-08-28,South,Referral
+149,2025-03-28,West,Referral
+150,2025-09-28,South,Referral
+151,2025-09-28,South,Paid Social
+152,2025-05-22,South,Paid Search
+153,2025-08-05,West,Paid Search
+154,2025-08-18,West,Paid Search
+155,2025-06-10,Northeast,Organic Search
+156,2025-04-11,West,Email
+157,2025-08-25,Northeast,Email
+158,2025-05-16,Northeast,Email
+159,2025-03-08,South,Paid Social
+160,2025-02-14,Midwest,Organic Search
+161,2025-09-15,West,Email
+162,2025-11-16,South,Paid Search
+163,2025-04-05,West,Paid Social
+164,2025-04-07,Midwest,Paid Search
+165,2025-03-17,South,Paid Social
+166,2025-01-20,West,Paid Social
+167,2025-01-20,Northeast,Paid Social
+168,2025-08-06,South,Organic Search
+169,2025-08-15,South,Organic Search
+170,2025-09-26,West,Paid Social
+171,2025-10-07,Midwest,Paid Search
+172,2025-05-26,Midwest,Paid Social
+173,2025-02-03,Northeast,Referral
+174,2025-02-04,West,Paid Search
+175,2025-09-04,Northeast,Email
+176,2025-05-14,Northeast,Paid Social
+177,2025-02-07,West,Paid Search
+178,2025-09-27,West,Paid Search
+179,2025-11-13,West,Paid Search
+180,2025-07-28,West,Email
+181,2025-08-29,Midwest,Organic Search
+182,2025-01-29,Midwest,Referral
+183,2025-10-09,Northeast,Paid Search
+184,2025-07-15,West,Paid Social
+185,2025-02-13,South,Paid Social
+186,2025-08-01,Northeast,Paid Search
+187,2025-06-09,South,Organic Search
+188,2025-03-12,Northeast,Paid Search
+189,2025-08-10,South,Paid Search
+190,2025-07-20,South,Paid Search
+191,2025-05-25,Northeast,Referral
+192,2025-07-10,Northeast,Organic Search
+193,2025-08-18,West,Email
+194,2025-07-24,West,Paid Search
+195,2025-09-23,South,Paid Social
+196,2025-04-02,Midwest,Email
+197,2025-03-10,West,Email
+198,2025-09-02,West,Paid Social
+199,2025-05-23,West,Email
+200,2025-01-19,Midwest,Organic Search
+201,2025-04-27,Midwest,Organic Search
+202,2025-07-30,Northeast,Paid Search
+203,2025-05-19,West,Paid Search
+204,2025-01-18,South,Referral
+205,2025-04-07,Northeast,Paid Social
+206,2025-04-03,West,Email
+207,2025-11-10,Midwest,Paid Social
+208,2025-04-23,Midwest,Organic Search
+209,2025-06-08,Midwest,Referral
+210,2025-08-02,South,Paid Search
+211,2025-10-18,West,Organic Search
+212,2025-04-02,West,Paid Social
+213,2025-08-30,South,Organic Search
+214,2025-08-06,West,Referral
+215,2025-07-21,Northeast,Organic Search
+216,2025-06-03,Northeast,Paid Social
+217,2025-01-19,West,Referral
+218,2025-10-19,Northeast,Email
+219,2025-08-24,South,Paid Social
+220,2025-08-14,South,Email
+221,2025-02-25,Northeast,Paid Search
+222,2025-02-04,West,Organic Search
+223,2025-07-11,West,Referral
+224,2025-01-17,Northeast,Paid Social
+225,2025-10-01,West,Paid Social
+226,2025-10-25,Midwest,Paid Social
+227,2025-01-07,West,Paid Social
+228,2025-03-04,West,Referral
+229,2025-04-22,South,Paid Search
+230,2025-04-26,West,Email
+231,2025-09-29,West,Paid Search
+232,2025-02-01,Northeast,Paid Social
+233,2025-04-11,Northeast,Paid Search
+234,2025-01-16,Northeast,Organic Search
+235,2025-08-06,West,Organic Search
+236,2025-05-14,West,Email
+237,2025-03-29,West,Email
+238,2025-10-10,Northeast,Organic Search
+239,2025-10-17,Northeast,Paid Search
+240,2025-02-19,Northeast,Organic Search
+241,2025-08-20,Northeast,Paid Social
+242,2025-02-12,Northeast,Email
+243,2025-03-18,Northeast,Paid Social
+244,2025-05-23,West,Paid Social
+245,2025-01-17,South,Email
+246,2025-02-14,West,Organic Search
+247,2025-01-11,Midwest,Paid Search
+248,2025-06-30,South,Organic Search
+249,2025-06-16,West,Organic Search
+250,2025-03-05,South,Organic Search
+251,2025-09-20,Northeast,Paid Search
+252,2025-07-28,Midwest,Email
+253,2025-09-24,Northeast,Paid Social
+254,2025-01-15,South,Referral
+255,2025-02-19,Northeast,Email
+256,2025-09-16,Northeast,Organic Search
+257,2025-08-06,South,Paid Social
+258,2025-02-28,Northeast,Email
+259,2025-03-31,West,Organic Search
+260,2025-09-18,Northeast,Email
+261,2025-11-09,Northeast,Paid Social
+262,2025-10-26,West,Paid Social
+263,2025-02-09,West,Organic Search
+264,2025-01-11,Northeast,Paid Search
+265,2025-08-03,West,Email
+266,2025-11-16,Midwest,Organic Search
+267,2025-04-28,West,Organic Search
+268,2025-11-09,South,Referral
+269,2025-09-24,Northeast,Paid Social
+270,2025-01-06,West,Organic Search
+271,2025-06-26,Northeast,Paid Social
+272,2025-02-15,South,Paid Social
+273,2025-06-28,South,Organic Search
+274,2025-09-28,South,Paid Social
+275,2025-10-29,West,Organic Search
+276,2025-07-12,West,Organic Search
+277,2025-08-23,West,Paid Search
+278,2025-04-06,South,Email
+279,2025-10-11,South,Paid Search
+280,2025-05-22,West,Organic Search
+281,2025-08-05,West,Paid Search
+282,2025-07-03,Northeast,Organic Search
+283,2025-04-18,Northeast,Organic Search
+284,2025-04-09,West,Email
+285,2025-09-10,Midwest,Email
+286,2025-07-19,South,Organic Search
+287,2025-05-21,Midwest,Email
+288,2025-08-25,West,Email
+289,2025-09-03,Midwest,Paid Social
+290,2025-08-12,South,Paid Social
+291,2025-05-06,Northeast,Referral
+292,2025-06-20,Northeast,Paid Social
+293,2025-04-24,Midwest,Paid Social
+294,2025-10-28,West,Paid Search
+295,2025-05-08,West,Organic Search
+296,2025-11-02,Midwest,Organic Search
+297,2025-02-20,West,Paid Social
+298,2025-01-08,West,Organic Search
+299,2025-05-30,South,Email
+300,2025-05-07,West,Paid Search
+301,2025-07-14,Midwest,Organic Search
+302,2025-11-07,West,Email
+303,2025-02-24,South,Paid Social
+304,2025-11-16,West,Referral
+305,2025-10-16,South,Referral
+306,2025-02-02,West,Paid Social
+307,2025-07-17,West,Paid Search
+308,2025-01-10,Midwest,Email
+309,2025-06-22,South,Paid Search
+310,2025-10-26,West,Paid Social
+311,2025-03-04,West,Paid Social
+312,2025-02-28,South,Email
+313,2025-05-24,Northeast,Referral
+314,2025-10-05,South,Paid Search
+315,2025-07-17,South,Paid Search
+316,2025-05-31,West,Organic Search
+317,2025-03-29,South,Referral
+318,2025-10-19,West,Paid Social
+319,2025-01-15,South,Email
+320,2025-06-21,West,Paid Social
+321,2025-09-25,Northeast,Email
+322,2025-10-05,West,Email
+323,2025-06-02,Northeast,Email
+324,2025-09-01,Northeast,Organic Search
+325,2025-10-14,Midwest,Email
+326,2025-05-16,South,Organic Search
+327,2025-07-09,West,Referral
+328,2025-10-10,West,Organic Search
+329,2025-02-01,South,Paid Search
+330,2025-06-28,Midwest,Paid Search
+331,2025-02-17,West,Organic Search
+332,2025-02-12,Midwest,Paid Search
+333,2025-03-24,West,Referral
+334,2025-08-02,West,Email
+335,2025-09-27,South,Organic Search
+336,2025-06-21,Northeast,Organic Search
+337,2025-02-03,West,Email
+338,2025-04-09,West,Paid Search
+339,2025-04-10,South,Organic Search
+340,2025-03-07,South,Paid Search
+341,2025-06-18,South,Paid Social
+342,2025-08-19,West,Email
+343,2025-03-27,Northeast,Paid Social
+344,2025-02-19,Northeast,Organic Search
+345,2025-06-28,West,Referral
+346,2025-05-03,West,Paid Search
+347,2025-06-06,South,Organic Search
+348,2025-11-01,West,Paid Search
+349,2025-08-23,West,Organic Search
+350,2025-10-14,West,Paid Search
+351,2025-07-31,Midwest,Paid Social
+352,2025-07-03,West,Organic Search
+353,2025-11-12,Northeast,Paid Search
+354,2025-09-01,West,Paid Social
+355,2025-01-01,South,Email
+356,2025-04-16,West,Paid Search
+357,2025-07-30,Midwest,Paid Search
+358,2025-09-05,Northeast,Email
+359,2025-03-01,South,Paid Social
+360,2025-01-08,South,Paid Search
+361,2025-06-07,South,Organic Search
+362,2025-08-18,South,Organic Search
+363,2025-10-03,West,Paid Social
+364,2025-08-10,Northeast,Email
+365,2025-07-31,Midwest,Organic Search
+366,2025-08-09,West,Email
+367,2025-03-02,South,Organic Search
+368,2025-03-03,Midwest,Referral
+369,2025-06-23,Northeast,Organic Search
+370,2025-08-28,Northeast,Organic Search
+371,2025-03-28,West,Paid Social
+372,2025-09-02,Midwest,Email
+373,2025-10-15,Midwest,Paid Search
+374,2025-08-22,South,Email
+375,2025-09-18,South,Email
+376,2025-08-28,Midwest,Email
+377,2025-08-23,West,Organic Search
+378,2025-02-12,Northeast,Email
+379,2025-10-27,Midwest,Organic Search
+380,2025-02-07,West,Organic Search
+381,2025-07-18,South,Paid Social
+382,2025-10-01,Midwest,Paid Social
+383,2025-05-21,Northeast,Paid Search
+384,2025-01-22,South,Paid Search
+385,2025-08-01,Midwest,Paid Social
+386,2025-02-10,West,Paid Social
+387,2025-05-07,West,Email
+388,2025-01-17,West,Paid Search
+389,2025-06-19,South,Organic Search
+390,2025-05-18,Midwest,Email
+391,2025-06-22,Northeast,Paid Social
+392,2025-05-23,Midwest,Paid Social
+393,2025-08-05,South,Paid Social
+394,2025-04-21,South,Organic Search
+395,2025-04-27,West,Email
+396,2025-05-21,South,Referral
+397,2025-03-06,Midwest,Organic Search
+398,2025-01-23,Northeast,Paid Social
+399,2025-10-14,West,Paid Search
+400,2025-02-09,Midwest,Paid Search
+401,2025-06-12,Northeast,Email
+402,2025-06-16,West,Paid Search
+403,2025-06-18,West,Organic Search
+404,2025-08-22,West,Email
+405,2025-06-18,West,Paid Social
+406,2025-06-12,West,Email
+407,2025-02-20,Northeast,Paid Search
+408,2025-09-12,Midwest,Paid Search
+409,2025-01-22,West,Organic Search
+410,2025-06-28,West,Organic Search
+411,2025-01-28,West,Organic Search
+412,2025-07-13,West,Organic Search
+413,2025-07-27,South,Paid Search
+414,2025-02-24,West,Referral
+415,2025-05-10,West,Paid Search
+416,2025-04-09,West,Paid Search
+417,2025-04-27,West,Organic Search
+418,2025-08-04,West,Paid Search
+419,2025-09-14,West,Paid Social
+420,2025-11-03,South,Paid Search
+421,2025-01-31,South,Organic Search
+422,2025-07-18,West,Paid Search
+423,2025-04-23,South,Paid Social
+424,2025-09-28,South,Paid Search
+425,2025-09-05,West,Email
+426,2025-10-24,West,Organic Search
+427,2025-01-25,West,Organic Search
+428,2025-01-22,West,Paid Social
+429,2025-02-03,South,Referral
+430,2025-02-21,South,Paid Search
+431,2025-05-21,South,Referral
+432,2025-02-07,South,Paid Social
+433,2025-07-18,Northeast,Paid Search
+434,2025-05-29,South,Organic Search
+435,2025-04-05,South,Paid Search
+436,2025-09-11,West,Paid Search
+437,2025-08-31,South,Paid Search
+438,2025-10-30,West,Paid Social
+439,2025-07-08,South,Organic Search
+440,2025-10-14,Northeast,Organic Search
+441,2025-04-01,Northeast,Email
+442,2025-02-28,Northeast,Paid Social
+443,2025-06-09,South,Paid Search
+444,2025-05-23,Northeast,Email
+445,2025-07-09,West,Email
+446,2025-07-01,Midwest,Email
+447,2025-04-20,Northeast,Organic Search
+448,2025-10-28,Northeast,Email
+449,2025-02-15,Northeast,Paid Social
+450,2025-07-26,West,Email
+451,2025-10-16,Northeast,Organic Search
+452,2025-10-08,Northeast,Email
+453,2025-01-29,West,Organic Search
+454,2025-04-16,Northeast,Organic Search
+455,2025-07-15,South,Email
+456,2025-08-15,Northeast,Organic Search
+457,2025-04-29,West,Paid Search
+458,2025-08-04,West,Referral
+459,2025-06-14,Northeast,Organic Search
+460,2025-06-04,Midwest,Organic Search
+461,2025-08-05,West,Paid Search
+462,2025-07-23,West,Paid Social
+463,2025-04-22,Northeast,Paid Social
+464,2025-06-25,Midwest,Paid Social
+465,2025-08-17,Northeast,Organic Search
+466,2025-01-21,West,Email
+467,2025-03-09,West,Email
+468,2025-08-15,Northeast,Organic Search
+469,2025-07-03,West,Paid Search
+470,2025-07-18,Northeast,Organic Search
+471,2025-02-10,Northeast,Organic Search
+472,2025-09-04,South,Paid Social
+473,2025-10-22,South,Paid Search
+474,2025-06-23,Northeast,Paid Search
+475,2025-04-24,Northeast,Paid Social
+476,2025-06-08,Midwest,Paid Search
+477,2025-07-21,Midwest,Referral
+478,2025-01-03,South,Email
+479,2025-08-04,South,Organic Search
+480,2025-06-12,West,Organic Search
+481,2025-06-13,Midwest,Paid Search
+482,2025-01-07,West,Organic Search
+483,2025-08-03,West,Paid Social
+484,2025-10-04,Northeast,Organic Search
+485,2025-08-18,West,Organic Search
+486,2025-02-18,South,Referral
+487,2025-10-26,Midwest,Paid Search
+488,2025-10-21,Midwest,Paid Search
+489,2025-07-15,South,Paid Social
+490,2025-04-12,South,Paid Search
+491,2025-03-29,West,Referral
+492,2025-10-04,West,Organic Search
+493,2025-03-07,West,Paid Social
+494,2025-04-19,Northeast,Organic Search
+495,2025-11-01,Northeast,Organic Search
+496,2025-09-03,Northeast,Paid Search
+497,2025-02-06,Midwest,Paid Search
+498,2025-09-14,West,Email
+499,2025-08-13,South,Paid Search
+500,2025-08-06,South,Referral
+501,2025-08-03,South,Referral
+502,2025-03-27,West,Email
+503,2025-10-02,Midwest,Email
+504,2025-07-13,South,Email
+505,2025-04-07,South,Email
+506,2025-09-15,West,Email
+507,2025-05-28,West,Referral
+508,2025-04-03,West,Email
+509,2025-06-17,South,Paid Search
+510,2025-07-17,Northeast,Organic Search
+511,2025-07-09,Northeast,Paid Social
+512,2025-08-10,West,Organic Search
+513,2025-02-27,West,Referral
+514,2025-02-26,Northeast,Email
+515,2025-07-23,South,Paid Search
+516,2025-06-03,South,Paid Search
+517,2025-07-22,Midwest,Paid Search
+518,2025-09-22,South,Email
+519,2025-10-21,Northeast,Referral
+520,2025-06-30,South,Paid Search
+521,2025-03-02,Midwest,Paid Search
+522,2025-06-06,West,Organic Search
+523,2025-08-05,Northeast,Paid Social
+524,2025-05-30,South,Referral
+525,2025-05-24,West,Organic Search
+526,2025-08-06,West,Paid Social
+527,2025-02-15,West,Paid Search
+528,2025-01-26,West,Paid Search
+529,2025-11-14,Northeast,Email
+530,2025-04-23,West,Paid Social
+531,2025-05-08,Northeast,Paid Social
+532,2025-04-08,Northeast,Organic Search
+533,2025-07-08,West,Paid Search
+534,2025-09-09,West,Paid Search
+535,2025-01-26,South,Email
+536,2025-11-17,Northeast,Paid Social
+537,2025-06-01,South,Organic Search
+538,2025-07-05,Midwest,Organic Search
+539,2025-01-07,South,Email
+540,2025-03-11,Midwest,Organic Search
+541,2025-07-24,Midwest,Organic Search
+542,2025-05-01,Northeast,Paid Social
+543,2025-02-13,West,Organic Search
+544,2025-06-05,Midwest,Paid Social
+545,2025-08-31,Midwest,Email
+546,2025-03-23,West,Paid Search
+547,2025-09-05,Northeast,Referral
+548,2025-04-13,Northeast,Organic Search
+549,2025-08-31,West,Email
+550,2025-01-06,West,Paid Social
+551,2025-04-04,West,Email
+552,2025-01-04,West,Organic Search
+553,2025-05-09,Northeast,Email
+554,2025-08-09,West,Paid Search
+555,2025-06-17,West,Organic Search
+556,2025-08-08,South,Paid Social
+557,2025-09-21,Northeast,Organic Search
+558,2025-03-05,Northeast,Organic Search
+559,2025-07-08,Northeast,Email
+560,2025-09-21,Northeast,Paid Search
+561,2025-08-12,South,Email
+562,2025-01-19,Midwest,Paid Social
+563,2025-02-16,Northeast,Organic Search
+564,2025-05-05,South,Organic Search
+565,2025-11-16,Midwest,Paid Search
+566,2025-01-27,Northeast,Paid Social
+567,2025-10-31,West,Paid Social
+568,2025-11-01,Northeast,Paid Social
+569,2025-01-26,South,Paid Social
+570,2025-08-01,West,Paid Social
+571,2025-01-01,South,Organic Search
+572,2025-03-04,South,Paid Search
+573,2025-01-31,Northeast,Paid Search
+574,2025-01-11,West,Email
+575,2025-10-13,Midwest,Referral
+576,2025-07-24,South,Organic Search
+577,2025-04-16,Midwest,Email
+578,2025-09-19,Midwest,Email
+579,2025-10-08,West,Organic Search
+580,2025-03-24,Midwest,Organic Search
+581,2025-09-24,Midwest,Referral
+582,2025-06-27,Northeast,Paid Search
+583,2025-01-12,South,Organic Search
+584,2025-01-11,Midwest,Paid Search
+585,2025-03-12,Midwest,Paid Social
+586,2025-05-16,Midwest,Organic Search
+587,2025-02-08,West,Referral
+588,2025-05-02,Midwest,Paid Social
+589,2025-07-14,Northeast,Paid Search
+590,2025-03-03,Northeast,Paid Social
+591,2025-07-28,West,Paid Search
+592,2025-09-17,Midwest,Organic Search
+593,2025-09-16,Midwest,Organic Search
+594,2025-08-13,South,Paid Search
+595,2025-01-21,South,Referral
+596,2025-01-10,West,Organic Search
+597,2025-07-25,West,Paid Search
+598,2025-04-07,Midwest,Paid Search
+599,2025-04-01,Northeast,Referral
+600,2025-05-30,Northeast,Organic Search
+601,2025-08-27,West,Email
+602,2025-01-31,Midwest,Paid Social
+603,2025-08-31,Midwest,Paid Search
+604,2025-10-17,West,Organic Search
+605,2025-10-18,South,Paid Social
+606,2025-06-30,West,Paid Social
+607,2025-06-17,West,Referral
+608,2025-10-21,West,Paid Search
+609,2025-07-25,South,Paid Search
+610,2025-09-06,South,Paid Social
+611,2025-05-12,West,Paid Search
+612,2025-09-23,South,Email
+613,2025-08-11,West,Paid Search
+614,2025-02-20,Midwest,Paid Social
+615,2025-01-20,West,Email
+616,2025-06-21,West,Paid Social
+617,2025-01-08,West,Email
+618,2025-08-30,Northeast,Referral
+619,2025-04-07,South,Paid Search
+620,2025-08-08,Northeast,Organic Search
+621,2025-06-05,Midwest,Paid Social
+622,2025-07-27,South,Paid Social
+623,2025-02-26,Midwest,Paid Search
+624,2025-10-21,Northeast,Paid Search
+625,2025-08-09,Northeast,Paid Search
+626,2025-01-23,South,Paid Search
+627,2025-06-20,West,Paid Social
+628,2025-08-08,Midwest,Referral
+629,2025-03-12,Northeast,Email
+630,2025-09-05,Midwest,Paid Search
+631,2025-06-28,Northeast,Paid Social
+632,2025-08-04,Northeast,Paid Search
+633,2025-05-12,Midwest,Email
+634,2025-01-10,South,Paid Search
+635,2025-03-08,Midwest,Referral
+636,2025-11-08,West,Email
+637,2025-07-17,Northeast,Email
+638,2025-10-10,Midwest,Organic Search
+639,2025-01-05,South,Paid Social
+640,2025-07-19,West,Paid Search
+641,2025-09-13,West,Referral
+642,2025-08-06,Northeast,Paid Social
+643,2025-01-13,West,Paid Social
+644,2025-06-12,Midwest,Organic Search
+645,2025-09-15,West,Referral
+646,2025-06-25,Midwest,Paid Social
+647,2025-05-09,South,Email
+648,2025-10-25,Midwest,Paid Search
+649,2025-05-04,Northeast,Organic Search
+650,2025-03-14,Midwest,Organic Search
+651,2025-06-08,Northeast,Paid Search
+652,2025-07-25,Midwest,Email
+653,2025-07-08,West,Email
+654,2025-09-19,South,Paid Search
+655,2025-04-16,Northeast,Email
+656,2025-08-03,Midwest,Paid Search
+657,2025-06-24,South,Email
+658,2025-02-04,Midwest,Referral
+659,2025-11-01,Midwest,Email
+660,2025-07-19,West,Paid Social
+661,2025-10-27,South,Paid Search
+662,2025-02-10,Northeast,Email
+663,2025-06-14,South,Organic Search
+664,2025-11-08,South,Referral
+665,2025-08-10,West,Referral
+666,2025-10-13,South,Paid Social
+667,2025-10-28,West,Organic Search
+668,2025-06-14,West,Paid Search
+669,2025-07-17,South,Organic Search
+670,2025-07-20,Midwest,Organic Search
+671,2025-02-10,Northeast,Organic Search
+672,2025-10-10,South,Referral
+673,2025-07-21,West,Email
+674,2025-05-08,Northeast,Paid Social
+675,2025-08-14,West,Paid Social
+676,2025-02-19,West,Email
+677,2025-03-04,Midwest,Organic Search
+678,2025-10-09,West,Organic Search
+679,2025-04-13,Midwest,Organic Search
+680,2025-08-03,Northeast,Organic Search
+681,2025-03-12,West,Paid Social
+682,2025-04-01,Northeast,Organic Search
+683,2025-09-05,Midwest,Paid Search
+684,2025-05-26,West,Email
+685,2025-05-20,Midwest,Email
+686,2025-02-02,South,Paid Social
+687,2025-10-20,West,Paid Social
+688,2025-08-24,Northeast,Paid Social
+689,2025-03-25,West,Paid Social
+690,2025-10-02,West,Email
+691,2025-04-07,West,Paid Social
+692,2025-10-16,South,Organic Search
+693,2025-05-26,West,Paid Social
+694,2025-01-27,Midwest,Paid Search
+695,2025-06-25,West,Paid Search
+696,2025-03-27,West,Paid Search
+697,2025-11-02,South,Paid Search
+698,2025-10-10,West,Email
+699,2025-08-09,Midwest,Email
+700,2025-01-07,Midwest,Paid Social
+701,2025-07-06,Northeast,Paid Search
+702,2025-01-04,Northeast,Paid Search
+703,2025-02-22,West,Paid Social
+704,2025-07-12,West,Paid Search
+705,2025-04-01,South,Email
+706,2025-02-20,Midwest,Paid Search
+707,2025-06-22,South,Paid Search
+708,2025-02-02,Northeast,Email
+709,2025-08-28,Midwest,Email
+710,2025-05-09,South,Paid Search
+711,2025-08-30,West,Organic Search
+712,2025-08-16,South,Paid Social
+713,2025-06-19,South,Email
+714,2025-07-23,West,Paid Search
+715,2025-05-25,South,Email
+716,2025-08-17,South,Paid Search
+717,2025-07-16,Midwest,Paid Social
+718,2025-05-15,Northeast,Paid Social
+719,2025-01-23,South,Paid Social
+720,2025-01-16,Midwest,Paid Social
+721,2025-07-22,West,Organic Search
+722,2025-07-16,South,Paid Social
+723,2025-05-17,Midwest,Referral
+724,2025-02-07,Midwest,Paid Social
+725,2025-06-28,Midwest,Email
+726,2025-01-28,South,Referral
+727,2025-05-13,Midwest,Email
+728,2025-06-23,South,Organic Search
+729,2025-06-08,Northeast,Organic Search
+730,2025-08-25,West,Paid Social
+731,2025-11-13,Northeast,Paid Search
+732,2025-03-27,West,Email
+733,2025-09-10,South,Paid Search
+734,2025-07-10,Northeast,Paid Search
+735,2025-06-08,Northeast,Organic Search
+736,2025-03-28,Northeast,Paid Social
+737,2025-05-14,Northeast,Organic Search
+738,2025-01-13,West,Email
+739,2025-05-14,Northeast,Paid Social
+740,2025-11-05,Midwest,Paid Social
+741,2025-09-10,Northeast,Paid Search
+742,2025-01-19,South,Paid Social
+743,2025-10-03,Northeast,Referral
+744,2025-11-01,West,Paid Search
+745,2025-10-25,South,Paid Search
+746,2025-02-04,South,Paid Social
+747,2025-07-16,Midwest,Paid Social
+748,2025-07-15,Northeast,Paid Social
+749,2025-01-31,West,Organic Search
+750,2025-01-14,South,Paid Search
+751,2025-02-10,Midwest,Referral
+752,2025-06-21,South,Paid Search
+753,2025-06-17,Midwest,Email
+754,2025-05-06,West,Paid Search
+755,2025-05-22,Midwest,Referral
+756,2025-03-19,Northeast,Organic Search
+757,2025-06-04,Midwest,Paid Search
+758,2025-09-27,Northeast,Paid Search
+759,2025-11-07,West,Paid Search
+760,2025-11-09,South,Organic Search
+761,2025-05-09,South,Email
+762,2025-09-20,Northeast,Organic Search
+763,2025-04-26,Northeast,Organic Search
+764,2025-01-15,Midwest,Paid Search
+765,2025-11-15,Northeast,Paid Social
+766,2025-11-08,South,Organic Search
+767,2025-03-15,West,Referral
+768,2025-11-12,Midwest,Paid Social
+769,2025-06-12,Midwest,Paid Search
+770,2025-03-17,Northeast,Email
+771,2025-05-17,South,Organic Search
+772,2025-10-02,West,Organic Search
+773,2025-07-31,Northeast,Organic Search
+774,2025-07-28,Midwest,Organic Search
+775,2025-05-08,West,Paid Social
+776,2025-10-26,West,Paid Social
+777,2025-04-22,Northeast,Paid Search
+778,2025-06-07,West,Organic Search
+779,2025-01-22,Northeast,Email
+780,2025-04-04,South,Referral
+781,2025-02-16,West,Paid Social
+782,2025-04-23,West,Email
+783,2025-01-25,South,Paid Search
+784,2025-02-20,South,Email
+785,2025-05-07,Midwest,Paid Search
+786,2025-08-27,West,Paid Social
+787,2025-04-23,Northeast,Email
+788,2025-06-22,Midwest,Referral
+789,2025-10-04,Midwest,Organic Search
+790,2025-07-17,South,Organic Search
+791,2025-08-17,South,Paid Search
+792,2025-03-02,Northeast,Organic Search
+793,2025-03-29,Midwest,Organic Search
+794,2025-04-20,Midwest,Email
+795,2025-06-23,Northeast,Paid Social
+796,2025-05-07,South,Paid Search
+797,2025-09-02,Midwest,Paid Social
+798,2025-11-10,Northeast,Paid Social
+799,2025-04-02,Northeast,Organic Search
+800,2025-11-09,West,Organic Search
+801,2025-05-10,Midwest,Organic Search
+802,2025-07-06,South,Paid Social
+803,2025-05-21,West,Paid Search
+804,2025-09-23,South,Paid Social
+805,2025-07-18,South,Paid Search
+806,2025-01-30,Northeast,Organic Search
+807,2025-08-26,West,Referral
+808,2025-06-05,Midwest,Organic Search
+809,2025-07-03,Northeast,Referral
+810,2025-10-02,Northeast,Paid Search
+811,2025-06-01,West,Organic Search
+812,2025-09-01,West,Email
+813,2025-08-26,South,Organic Search
+814,2025-01-15,West,Referral
+815,2025-07-15,Midwest,Organic Search
+816,2025-04-05,South,Referral
+817,2025-10-10,South,Organic Search
+818,2025-11-13,South,Email
+819,2025-10-21,Northeast,Organic Search
+820,2025-04-11,South,Organic Search
+821,2025-03-27,South,Paid Social
+822,2025-02-27,South,Organic Search
+823,2025-03-08,Northeast,Email
+824,2025-08-31,South,Paid Search
+825,2025-01-13,West,Organic Search
+826,2025-08-27,Northeast,Paid Search
+827,2025-07-22,South,Email
+828,2025-10-11,Northeast,Organic Search
+829,2025-04-21,West,Email
+830,2025-03-21,South,Organic Search
+831,2025-08-28,West,Paid Social
+832,2025-09-25,West,Paid Search
+833,2025-05-23,Northeast,Paid Social
+834,2025-10-02,South,Paid Search
+835,2025-06-13,West,Email
+836,2025-01-18,Midwest,Paid Social
+837,2025-05-14,Northeast,Email
+838,2025-02-28,West,Paid Social
+839,2025-10-17,Northeast,Paid Social
+840,2025-05-08,South,Email
+841,2025-09-02,West,Email
+842,2025-11-04,West,Organic Search
+843,2025-05-19,West,Email
+844,2025-10-11,West,Referral
+845,2025-02-10,Midwest,Organic Search
+846,2025-07-08,Midwest,Email
+847,2025-10-19,West,Paid Search
+848,2025-07-09,Northeast,Paid Search
+849,2025-06-24,Northeast,Email
+850,2025-06-28,West,Organic Search
+851,2025-08-25,Midwest,Paid Search
+852,2025-01-28,Midwest,Referral
+853,2025-11-05,Midwest,Paid Search
+854,2025-05-06,West,Organic Search
+855,2025-04-15,South,Paid Social
+856,2025-05-27,West,Email
+857,2025-11-07,South,Paid Search
+858,2025-11-16,West,Paid Search
+859,2025-01-05,Midwest,Paid Social
+860,2025-09-06,West,Referral
+861,2025-03-17,Northeast,Organic Search
+862,2025-10-21,West,Paid Social
+863,2025-10-26,West,Paid Social
+864,2025-06-19,South,Paid Search
+865,2025-06-15,Northeast,Referral
+866,2025-08-17,South,Referral
+867,2025-07-18,Northeast,Paid Search
+868,2025-08-23,West,Organic Search
+869,2025-09-23,West,Paid Social
+870,2025-05-27,West,Referral
+871,2025-02-17,South,Referral
+872,2025-02-14,Midwest,Referral
+873,2025-07-28,Northeast,Referral
+874,2025-11-01,South,Paid Search
+875,2025-10-01,West,Paid Social
+876,2025-04-20,Midwest,Paid Social
+877,2025-11-04,Northeast,Organic Search
+878,2025-04-04,South,Paid Search
+879,2025-05-21,Northeast,Paid Social
+880,2025-07-17,West,Organic Search
+881,2025-05-11,West,Email
+882,2025-09-20,Northeast,Paid Search
+883,2025-03-21,Northeast,Organic Search
+884,2025-09-08,West,Paid Search
+885,2025-05-11,Midwest,Paid Search
+886,2025-08-25,West,Paid Search
+887,2025-05-14,Northeast,Email
+888,2025-10-27,West,Email
+889,2025-06-15,South,Organic Search
+890,2025-07-29,South,Paid Social
+891,2025-04-27,West,Organic Search
+892,2025-09-28,Midwest,Paid Search
+893,2025-01-21,Northeast,Organic Search
+894,2025-01-23,West,Email
+895,2025-09-08,West,Organic Search
+896,2025-05-10,West,Paid Search
+897,2025-03-08,Northeast,Email
+898,2025-02-07,South,Organic Search
+899,2025-03-28,Northeast,Referral
+900,2025-04-25,Northeast,Paid Social
+901,2025-08-01,Northeast,Email
+902,2025-05-13,South,Organic Search
+903,2025-04-09,Northeast,Paid Search
+904,2025-02-18,Northeast,Paid Social
+905,2025-07-18,West,Email
+906,2025-10-22,Midwest,Paid Social
+907,2025-02-25,South,Paid Social
+908,2025-07-06,Northeast,Email
+909,2025-08-28,West,Organic Search
+910,2025-01-23,South,Email
+911,2025-07-07,South,Organic Search
+912,2025-06-26,Northeast,Email
+913,2025-09-30,Northeast,Paid Social
+914,2025-03-23,West,Paid Social
+915,2025-05-17,South,Organic Search
+916,2025-08-29,Northeast,Paid Social
+917,2025-08-11,South,Email
+918,2025-10-26,Northeast,Email
+919,2025-07-18,South,Paid Search
+920,2025-05-08,West,Paid Search
+921,2025-06-22,West,Organic Search
+922,2025-04-20,West,Paid Social
+923,2025-10-26,Midwest,Organic Search
+924,2025-06-25,Midwest,Paid Search
+925,2025-10-11,West,Paid Search
+926,2025-04-28,West,Paid Search
+927,2025-03-19,West,Referral
+928,2025-09-28,Midwest,Organic Search
+929,2025-08-02,Midwest,Paid Search
+930,2025-07-17,Midwest,Paid Search
+931,2025-09-24,Midwest,Organic Search
+932,2025-06-21,Northeast,Paid Search
+933,2025-03-16,South,Paid Social
+934,2025-06-26,Northeast,Organic Search
+935,2025-08-12,Northeast,Paid Search
+936,2025-07-08,West,Email
+937,2025-03-25,Northeast,Email
+938,2025-03-20,Northeast,Organic Search
+939,2025-07-09,Midwest,Referral
+940,2025-10-15,West,Email
+941,2025-09-24,Northeast,Organic Search
+942,2025-04-01,South,Paid Search
+943,2025-04-26,Midwest,Referral
+944,2025-08-30,West,Email
+945,2025-10-16,South,Organic Search
+946,2025-09-16,Northeast,Paid Search
+947,2025-06-30,South,Email
+948,2025-05-26,Northeast,Paid Search
+949,2025-09-01,West,Email
+950,2025-03-27,West,Referral
+951,2025-06-02,West,Paid Search
+952,2025-03-15,South,Referral
+953,2025-04-29,Midwest,Organic Search
+954,2025-01-01,Northeast,Organic Search
+955,2025-01-24,South,Email
+956,2025-04-10,Midwest,Paid Search
+957,2025-01-18,South,Organic Search
+958,2025-01-26,West,Organic Search
+959,2025-07-07,West,Email
+960,2025-01-17,Midwest,Organic Search
+961,2025-08-17,South,Email
+962,2025-08-01,Northeast,Paid Search
+963,2025-10-22,West,Paid Social
+964,2025-10-04,West,Organic Search
+965,2025-11-04,South,Paid Search
+966,2025-06-07,Northeast,Organic Search
+967,2025-04-26,Northeast,Organic Search
+968,2025-01-03,South,Paid Search
+969,2025-06-18,Midwest,Referral
+970,2025-04-08,Northeast,Paid Search
+971,2025-03-24,West,Paid Social
+972,2025-01-22,Northeast,Paid Search
+973,2025-01-08,West,Paid Search
+974,2025-06-19,West,Organic Search
+975,2025-09-04,West,Organic Search
+976,2025-01-07,South,Paid Search
+977,2025-05-04,West,Referral
+978,2025-08-01,Northeast,Paid Social
+979,2025-03-27,West,Paid Search
+980,2025-10-05,Midwest,Referral
+981,2025-03-18,Northeast,Referral
+982,2025-01-13,Midwest,Referral
+983,2025-03-17,South,Email
+984,2025-01-16,South,Paid Search
+985,2025-03-10,West,Organic Search
+986,2025-01-03,South,Organic Search
+987,2025-04-30,Northeast,Organic Search
+988,2025-10-16,Northeast,Paid Social
+989,2025-04-11,West,Email
+990,2025-03-14,West,Paid Search
+991,2025-05-01,South,Paid Social
+992,2025-04-07,West,Paid Search
+993,2025-04-23,Northeast,Email
+994,2025-07-03,Midwest,Paid Social
+995,2025-05-01,Midwest,Referral
+996,2025-01-09,Northeast,Organic Search
+997,2025-02-08,West,Paid Social
+998,2025-08-29,West,Paid Social
+999,2025-05-06,Midwest,Email
+1000,2025-05-14,West,Referral
+1001,2025-05-15,West,Email
+1002,2025-08-20,Northeast,Referral
+1003,2025-03-16,Midwest,Organic Search
+1004,2025-08-05,West,Email
+1005,2025-04-03,Northeast,Paid Search
+1006,2025-08-10,Northeast,Paid Social
+1007,2025-04-20,West,Organic Search
+1008,2025-07-04,West,Paid Social
+1009,2025-05-29,Northeast,Paid Social
+1010,2025-10-10,West,Organic Search
+1011,2025-04-29,West,Referral
+1012,2025-09-26,South,Paid Search
+1013,2025-03-29,Northeast,Organic Search
+1014,2025-01-13,Midwest,Paid Search
+1015,2025-08-10,Midwest,Paid Search
+1016,2025-05-18,South,Paid Social
+1017,2025-11-02,Midwest,Referral
+1018,2025-02-07,Northeast,Paid Search
+1019,2025-08-19,South,Paid Social
+1020,2025-03-22,South,Referral
+1021,2025-04-16,West,Organic Search
+1022,2025-03-21,Northeast,Paid Social
+1023,2025-06-06,West,Organic Search
+1024,2025-03-12,Midwest,Paid Search
+1025,2025-08-01,Northeast,Organic Search
+1026,2025-03-08,South,Email
+1027,2025-07-19,South,Paid Social
+1028,2025-09-10,Northeast,Paid Search
+1029,2025-09-26,Northeast,Email
+1030,2025-02-04,West,Referral
+1031,2025-09-07,South,Paid Social
+1032,2025-08-05,Northeast,Paid Social
+1033,2025-02-02,Midwest,Organic Search
+1034,2025-07-26,South,Referral
+1035,2025-06-07,Midwest,Paid Social
+1036,2025-10-06,South,Referral
+1037,2025-07-26,South,Organic Search
+1038,2025-02-12,Midwest,Paid Social
+1039,2025-05-16,West,Referral
+1040,2025-03-02,South,Paid Social
+1041,2025-09-21,West,Paid Social
+1042,2025-02-11,Northeast,Email
+1043,2025-11-01,South,Paid Search
+1044,2025-03-14,Northeast,Paid Social
+1045,2025-03-17,West,Organic Search
+1046,2025-02-05,Midwest,Paid Search
+1047,2025-04-06,Midwest,Email
+1048,2025-07-15,West,Paid Social
+1049,2025-01-29,Midwest,Referral
+1050,2025-07-08,Midwest,Paid Social
+1051,2025-11-14,West,Email
+1052,2025-08-26,Northeast,Paid Search
+1053,2025-02-10,Northeast,Organic Search
+1054,2025-03-02,Northeast,Referral
+1055,2025-03-10,West,Referral
+1056,2025-03-07,Northeast,Paid Search
+1057,2025-04-25,West,Organic Search
+1058,2025-06-10,Midwest,Paid Search
+1059,2025-06-12,Midwest,Referral
+1060,2025-09-26,West,Organic Search
+1061,2025-09-09,West,Email
+1062,2025-05-07,Midwest,Referral
+1063,2025-01-31,South,Organic Search
+1064,2025-08-18,Midwest,Email
+1065,2025-04-23,Midwest,Organic Search
+1066,2025-02-21,Midwest,Paid Social
+1067,2025-04-02,Northeast,Organic Search
+1068,2025-08-18,Northeast,Paid Search
+1069,2025-11-05,West,Paid Social
+1070,2025-02-06,Northeast,Paid Search
+1071,2025-05-23,West,Paid Social
+1072,2025-10-02,Northeast,Email
+1073,2025-05-18,West,Paid Search
+1074,2025-01-22,Midwest,Organic Search
+1075,2025-04-24,Northeast,Paid Social
+1076,2025-03-28,South,Organic Search
+1077,2025-06-19,Northeast,Referral
+1078,2025-05-15,Midwest,Paid Search
+1079,2025-07-28,Northeast,Email
+1080,2025-05-11,West,Paid Search
+1081,2025-09-21,West,Paid Search
+1082,2025-05-03,Northeast,Email
+1083,2025-05-29,South,Paid Search
+1084,2025-05-07,South,Email
+1085,2025-05-22,Midwest,Organic Search
+1086,2025-10-24,West,Referral
+1087,2025-02-01,South,Paid Search
+1088,2025-08-18,Midwest,Paid Social
+1089,2025-10-03,South,Paid Search
+1090,2025-02-16,Northeast,Paid Search
+1091,2025-05-04,West,Paid Search
+1092,2025-09-13,Midwest,Referral
+1093,2025-10-23,Midwest,Organic Search
+1094,2025-02-03,South,Email
+1095,2025-11-09,South,Paid Social
+1096,2025-01-05,South,Paid Social
+1097,2025-06-08,West,Email
+1098,2025-06-09,West,Paid Social
+1099,2025-08-16,West,Organic Search
+1100,2025-04-08,West,Referral
+1101,2025-01-29,Northeast,Paid Search
+1102,2025-10-25,West,Organic Search
+1103,2025-05-23,Midwest,Organic Search
+1104,2025-08-01,Northeast,Referral
+1105,2025-09-03,South,Referral
+1106,2025-03-04,Midwest,Organic Search
+1107,2025-06-19,South,Paid Search
+1108,2025-01-17,West,Email
+1109,2025-01-08,Northeast,Email
+1110,2025-09-19,Northeast,Paid Social
+1111,2025-08-28,West,Paid Search
+1112,2025-02-25,Midwest,Email
+1113,2025-09-11,South,Email
+1114,2025-09-15,South,Paid Search
+1115,2025-03-19,South,Paid Social
+1116,2025-02-18,Northeast,Organic Search
+1117,2025-05-19,South,Paid Search
+1118,2025-06-14,West,Email
+1119,2025-05-31,West,Paid Search
+1120,2025-09-09,Midwest,Paid Search
+1121,2025-11-09,Northeast,Referral
+1122,2025-01-13,Northeast,Referral
+1123,2025-02-14,Midwest,Organic Search
+1124,2025-09-08,West,Paid Social
+1125,2025-10-11,West,Paid Search
+1126,2025-02-06,Midwest,Paid Social
+1127,2025-05-07,West,Organic Search
+1128,2025-04-12,West,Email
+1129,2025-02-16,South,Paid Search
+1130,2025-09-11,West,Organic Search
+1131,2025-08-05,West,Organic Search
+1132,2025-10-05,West,Paid Search
+1133,2025-02-06,West,Email
+1134,2025-01-28,West,Paid Social
+1135,2025-05-03,Northeast,Paid Social
+1136,2025-06-20,Northeast,Paid Social
+1137,2025-02-23,Midwest,Paid Social
+1138,2025-03-13,West,Email
+1139,2025-09-26,Northeast,Email
+1140,2025-06-30,West,Paid Social
+1141,2025-05-15,West,Organic Search
+1142,2025-06-17,West,Paid Social
+1143,2025-01-04,West,Paid Search
+1144,2025-04-17,Northeast,Paid Search
+1145,2025-09-25,South,Paid Search
+1146,2025-02-09,Northeast,Paid Social
+1147,2025-06-14,West,Paid Social
+1148,2025-04-18,South,Organic Search
+1149,2025-08-26,West,Organic Search
+1150,2025-04-15,Midwest,Paid Search
+1151,2025-02-27,Midwest,Organic Search
+1152,2025-02-21,West,Paid Search
+1153,2025-01-05,West,Organic Search
+1154,2025-03-11,Northeast,Email
+1155,2025-06-24,West,Organic Search
+1156,2025-10-14,Northeast,Email
+1157,2025-06-16,Midwest,Referral
+1158,2025-02-15,South,Organic Search
+1159,2025-04-05,Midwest,Paid Social
+1160,2025-10-28,Midwest,Organic Search
+1161,2025-10-26,Northeast,Referral
+1162,2025-09-29,Northeast,Paid Search
+1163,2025-01-19,West,Organic Search
+1164,2025-02-14,West,Paid Search
+1165,2025-02-05,South,Paid Social
+1166,2025-01-03,South,Paid Search
+1167,2025-02-15,South,Organic Search
+1168,2025-11-13,South,Email
+1169,2025-09-29,South,Paid Search
+1170,2025-05-18,Northeast,Paid Search
+1171,2025-03-10,South,Organic Search
+1172,2025-04-07,West,Email
+1173,2025-10-13,West,Email
+1174,2025-07-25,South,Paid Social
+1175,2025-05-18,South,Organic Search
+1176,2025-01-20,Midwest,Organic Search
+1177,2025-07-18,West,Paid Search
+1178,2025-02-15,Northeast,Organic Search
+1179,2025-01-27,West,Referral
+1180,2025-04-12,Midwest,Paid Search
+1181,2025-09-02,West,Paid Search
+1182,2025-05-25,Northeast,Referral
+1183,2025-03-01,Northeast,Paid Search
+1184,2025-07-03,South,Paid Search
+1185,2025-01-01,Northeast,Email
+1186,2025-09-05,Northeast,Paid Social
+1187,2025-02-28,Midwest,Paid Search
+1188,2025-08-18,Midwest,Email
+1189,2025-08-05,South,Email
+1190,2025-06-10,Northeast,Organic Search
+1191,2025-07-09,Northeast,Organic Search
+1192,2025-09-04,Midwest,Paid Search
+1193,2025-04-12,Northeast,Referral
+1194,2025-03-10,Midwest,Paid Social
+1195,2025-07-25,West,Organic Search
+1196,2025-03-23,Northeast,Referral
+1197,2025-05-28,Northeast,Organic Search
+1198,2025-07-04,Midwest,Paid Social
+1199,2025-05-04,West,Organic Search
+1200,2025-07-16,Northeast,Paid Search
+1201,2025-05-27,Midwest,Paid Search
+1202,2025-03-17,Midwest,Organic Search
+1203,2025-09-11,West,Organic Search
+1204,2025-03-26,South,Organic Search
+1205,2025-10-09,Northeast,Referral
+1206,2025-03-04,West,Referral
+1207,2025-05-08,West,Paid Search
+1208,2025-06-17,West,Organic Search
+1209,2025-04-18,South,Referral
+1210,2025-07-22,West,Paid Social
+1211,2025-02-16,Northeast,Organic Search
+1212,2025-09-09,Northeast,Email
+1213,2025-04-29,Midwest,Paid Search
+1214,2025-07-23,South,Organic Search
+1215,2025-01-13,Northeast,Referral
+1216,2025-08-13,West,Email
+1217,2025-05-16,Midwest,Organic Search
+1218,2025-01-24,Midwest,Paid Social
+1219,2025-01-17,Northeast,Email
+1220,2025-02-11,Midwest,Email
+1221,2025-10-16,South,Email
+1222,2025-01-08,Northeast,Email
+1223,2025-05-23,West,Organic Search
+1224,2025-10-02,Midwest,Organic Search
+1225,2025-01-12,West,Organic Search
+1226,2025-03-19,South,Organic Search
+1227,2025-05-28,West,Referral
+1228,2025-07-31,Northeast,Email
+1229,2025-08-19,Northeast,Paid Search
+1230,2025-08-06,South,Organic Search
+1231,2025-01-31,South,Email
+1232,2025-01-21,Northeast,Organic Search
+1233,2025-01-27,Northeast,Email
+1234,2025-07-17,West,Referral
+1235,2025-10-02,South,Paid Search
+1236,2025-01-20,West,Paid Search
+1237,2025-03-20,South,Referral
+1238,2025-10-16,West,Paid Search
+1239,2025-10-26,Midwest,Paid Search
+1240,2025-11-09,West,Paid Search
+1241,2025-06-18,West,Paid Social
+1242,2025-01-26,West,Email
+1243,2025-06-18,Northeast,Paid Social
+1244,2025-05-18,Northeast,Paid Search
+1245,2025-11-12,Midwest,Email
+1246,2025-11-01,Northeast,Paid Search
+1247,2025-03-23,South,Referral
+1248,2025-07-23,Northeast,Organic Search
+1249,2025-04-20,Midwest,Referral
+1250,2025-02-12,Midwest,Email
+1251,2025-01-21,West,Referral
+1252,2025-01-11,Midwest,Referral
+1253,2025-02-04,South,Email
+1254,2025-08-10,Midwest,Organic Search
+1255,2025-06-30,South,Organic Search
+1256,2025-05-11,South,Paid Search
+1257,2025-06-04,South,Organic Search
+1258,2025-09-10,Northeast,Organic Search
+1259,2025-05-28,South,Email
+1260,2025-11-02,South,Referral
+1261,2025-08-04,Midwest,Paid Search
+1262,2025-01-04,Midwest,Organic Search
+1263,2025-10-25,Midwest,Organic Search
+1264,2025-01-06,Midwest,Organic Search
+1265,2025-06-22,Northeast,Paid Search
+1266,2025-06-27,South,Paid Social
+1267,2025-03-05,West,Paid Social
+1268,2025-08-09,Northeast,Paid Search
+1269,2025-02-09,Midwest,Organic Search
+1270,2025-10-31,West,Paid Search
+1271,2025-09-27,West,Paid Search
+1272,2025-01-16,South,Email
+1273,2025-08-13,Midwest,Organic Search
+1274,2025-02-21,South,Paid Search
+1275,2025-07-16,Midwest,Paid Social
+1276,2025-02-26,West,Email
+1277,2025-07-05,West,Referral
+1278,2025-01-09,Midwest,Paid Search
+1279,2025-01-27,South,Paid Search
+1280,2025-01-30,West,Referral
+1281,2025-02-12,West,Paid Social
+1282,2025-02-12,Northeast,Paid Search
+1283,2025-02-28,West,Email
+1284,2025-01-20,West,Paid Search
+1285,2025-11-11,West,Email
+1286,2025-08-19,Northeast,Paid Search
+1287,2025-07-18,West,Organic Search
+1288,2025-01-03,South,Organic Search
+1289,2025-10-30,Northeast,Referral
+1290,2025-11-16,South,Email
+1291,2025-10-02,Northeast,Email
+1292,2025-11-14,West,Paid Social
+1293,2025-09-08,West,Paid Search
+1294,2025-05-23,Northeast,Paid Social
+1295,2025-02-01,West,Email
+1296,2025-03-01,West,Paid Search
+1297,2025-02-26,Northeast,Paid Search
+1298,2025-08-07,Northeast,Referral
+1299,2025-07-13,West,Organic Search
+1300,2025-01-22,West,Organic Search
+1301,2025-08-29,West,Organic Search
+1302,2025-02-22,Midwest,Email
+1303,2025-07-09,Northeast,Email
+1304,2025-01-28,West,Referral
+1305,2025-02-18,Northeast,Email
+1306,2025-11-03,West,Paid Search
+1307,2025-03-29,Midwest,Referral
+1308,2025-02-14,Northeast,Paid Search
+1309,2025-02-23,Midwest,Paid Search
+1310,2025-03-26,Northeast,Organic Search
+1311,2025-05-11,Northeast,Referral
+1312,2025-03-30,South,Email
+1313,2025-01-18,Northeast,Email
+1314,2025-05-19,Northeast,Organic Search
+1315,2025-04-17,Midwest,Paid Search
+1316,2025-10-04,South,Organic Search
+1317,2025-08-30,Midwest,Organic Search
+1318,2025-01-11,West,Paid Search
+1319,2025-04-12,South,Email
+1320,2025-11-07,Northeast,Organic Search
+1321,2025-04-03,West,Organic Search
+1322,2025-02-20,West,Paid Social
+1323,2025-06-25,West,Paid Search
+1324,2025-03-24,Northeast,Paid Social
+1325,2025-11-12,Northeast,Email
+1326,2025-03-08,South,Organic Search
+1327,2025-01-22,Midwest,Paid Search
+1328,2025-10-11,Northeast,Organic Search
+1329,2025-02-10,West,Organic Search
+1330,2025-09-24,Northeast,Paid Search
+1331,2025-02-23,South,Paid Social
+1332,2025-02-20,West,Paid Search
+1333,2025-05-20,Northeast,Organic Search
+1334,2025-05-03,West,Organic Search
+1335,2025-08-19,Northeast,Referral
+1336,2025-07-03,West,Organic Search
+1337,2025-09-18,Northeast,Organic Search
+1338,2025-01-14,Midwest,Organic Search
+1339,2025-01-28,Midwest,Paid Social
+1340,2025-05-28,Midwest,Organic Search
+1341,2025-01-25,West,Paid Social
+1342,2025-04-15,Midwest,Paid Search
+1343,2025-10-31,Midwest,Paid Social
+1344,2025-08-15,Midwest,Email
+1345,2025-11-10,West,Organic Search
+1346,2025-05-30,South,Paid Search
+1347,2025-04-20,South,Organic Search
+1348,2025-10-30,West,Organic Search
+1349,2025-08-16,West,Paid Social
+1350,2025-10-26,West,Paid Social
+1351,2025-09-10,South,Organic Search
+1352,2025-01-11,West,Paid Search
+1353,2025-01-27,Midwest,Organic Search
+1354,2025-06-07,West,Email
+1355,2025-01-27,Northeast,Email
+1356,2025-11-04,West,Referral
+1357,2025-10-15,West,Paid Social
+1358,2025-01-22,Northeast,Organic Search
+1359,2025-03-11,Northeast,Paid Search
+1360,2025-03-26,Northeast,Paid Search
+1361,2025-08-31,Midwest,Paid Social
+1362,2025-04-01,Midwest,Referral
+1363,2025-08-16,Northeast,Referral
+1364,2025-07-16,South,Organic Search
+1365,2025-02-08,Northeast,Paid Social
+1366,2025-08-01,West,Email
+1367,2025-04-25,Midwest,Organic Search
+1368,2025-07-05,West,Referral
+1369,2025-02-12,West,Paid Search
+1370,2025-04-12,West,Email
+1371,2025-07-16,South,Referral
+1372,2025-01-20,Midwest,Organic Search
+1373,2025-09-21,Midwest,Paid Search
+1374,2025-05-23,Northeast,Email
+1375,2025-08-06,Northeast,Paid Social
+1376,2025-07-06,Midwest,Email
+1377,2025-10-08,Midwest,Paid Search
+1378,2025-02-22,Northeast,Email
+1379,2025-11-14,Midwest,Paid Social
+1380,2025-07-24,West,Paid Search
+1381,2025-07-30,Midwest,Email
+1382,2025-08-24,South,Organic Search
+1383,2025-06-24,South,Paid Search
+1384,2025-02-06,Northeast,Email
+1385,2025-07-01,West,Referral
+1386,2025-11-02,Northeast,Email
+1387,2025-09-14,South,Organic Search
+1388,2025-11-02,West,Organic Search
+1389,2025-01-20,West,Referral
+1390,2025-03-29,Northeast,Paid Search
+1391,2025-10-11,Northeast,Paid Search
+1392,2025-10-02,West,Paid Search
+1393,2025-07-29,Midwest,Email
+1394,2025-10-03,West,Paid Social
+1395,2025-07-07,West,Paid Search
+1396,2025-07-25,West,Organic Search
+1397,2025-04-16,West,Paid Search
+1398,2025-10-22,Northeast,Email
+1399,2025-07-21,West,Email
+1400,2025-03-29,Northeast,Organic Search
+1401,2025-05-13,Midwest,Paid Social
+1402,2025-03-03,South,Paid Search
+1403,2025-10-20,Northeast,Email
+1404,2025-06-28,West,Referral
+1405,2025-01-02,Northeast,Organic Search
+1406,2025-03-19,West,Organic Search
+1407,2025-01-12,West,Paid Social
+1408,2025-01-16,Northeast,Organic Search
+1409,2025-01-19,Northeast,Paid Social
+1410,2025-05-12,West,Organic Search
+1411,2025-03-30,Northeast,Email
+1412,2025-09-26,Northeast,Paid Social
+1413,2025-09-10,South,Paid Search
+1414,2025-02-11,Northeast,Organic Search
+1415,2025-10-16,South,Organic Search
+1416,2025-03-13,Northeast,Referral
+1417,2025-07-14,West,Organic Search
+1418,2025-02-11,South,Email
+1419,2025-01-13,Northeast,Organic Search
+1420,2025-04-23,West,Organic Search
+1421,2025-10-04,West,Paid Search
+1422,2025-03-08,Northeast,Organic Search
+1423,2025-03-12,Midwest,Paid Search
+1424,2025-05-22,Northeast,Paid Search
+1425,2025-09-16,Midwest,Email
+1426,2025-08-30,Northeast,Organic Search
+1427,2025-04-12,West,Email
+1428,2025-11-11,Midwest,Organic Search
+1429,2025-02-10,South,Paid Search
+1430,2025-01-02,Midwest,Email
+1431,2025-06-24,West,Organic Search
+1432,2025-10-16,West,Email
+1433,2025-02-09,South,Organic Search
+1434,2025-08-10,West,Email
+1435,2025-06-08,West,Paid Search
+1436,2025-07-17,Northeast,Paid Search
+1437,2025-11-07,South,Organic Search
+1438,2025-03-03,Northeast,Referral
+1439,2025-07-09,West,Email
+1440,2025-10-16,Northeast,Email
+1441,2025-03-13,South,Organic Search
+1442,2025-03-21,South,Referral
+1443,2025-11-08,Northeast,Paid Search
+1444,2025-05-20,Northeast,Email
+1445,2025-01-05,South,Organic Search
+1446,2025-01-17,South,Paid Search
+1447,2025-05-14,Midwest,Email
+1448,2025-08-29,South,Organic Search
+1449,2025-09-19,South,Paid Social
+1450,2025-02-15,Northeast,Referral
+1451,2025-10-26,Northeast,Email
+1452,2025-04-11,Midwest,Organic Search
+1453,2025-10-01,West,Email
+1454,2025-01-02,South,Paid Social
+1455,2025-01-07,Midwest,Organic Search
+1456,2025-01-11,South,Referral
+1457,2025-07-26,West,Paid Social
+1458,2025-06-30,Northeast,Organic Search
+1459,2025-06-07,Northeast,Email
+1460,2025-04-09,South,Paid Social
+1461,2025-05-02,Northeast,Referral
+1462,2025-04-26,South,Paid Social
+1463,2025-01-15,West,Paid Social
+1464,2025-08-13,South,Paid Social
+1465,2025-02-15,South,Paid Social
+1466,2025-11-01,West,Organic Search
+1467,2025-08-04,Northeast,Paid Social
+1468,2025-03-25,Northeast,Organic Search
+1469,2025-09-07,Northeast,Referral
+1470,2025-06-29,Northeast,Paid Search
+1471,2025-04-23,West,Referral
+1472,2025-04-15,South,Referral
+1473,2025-05-03,Midwest,Referral
+1474,2025-01-13,South,Email
+1475,2025-10-12,South,Organic Search
+1476,2025-03-06,West,Paid Social
+1477,2025-02-08,Midwest,Paid Search
+1478,2025-06-29,Midwest,Organic Search
+1479,2025-05-30,West,Paid Search
+1480,2025-04-08,South,Paid Social
+1481,2025-10-28,West,Email
+1482,2025-03-14,South,Paid Social
+1483,2025-06-16,South,Paid Social
+1484,2025-04-01,Midwest,Paid Social
+1485,2025-01-26,South,Paid Search
+1486,2025-05-21,South,Organic Search
+1487,2025-10-19,Midwest,Email
+1488,2025-03-10,South,Organic Search
+1489,2025-10-19,Midwest,Organic Search
+1490,2025-10-10,Northeast,Paid Social
+1491,2025-03-26,West,Paid Search
+1492,2025-10-05,West,Referral
+1493,2025-02-17,Northeast,Paid Search
+1494,2025-08-12,Midwest,Organic Search
+1495,2025-02-09,Northeast,Organic Search
+1496,2025-03-19,Northeast,Paid Search
+1497,2025-06-13,South,Organic Search
+1498,2025-04-06,West,Paid Search
+1499,2025-05-01,Northeast,Organic Search
+1500,2025-10-06,West,Email
+1501,2025-01-05,West,Organic Search
+1502,2025-10-01,Northeast,Organic Search
+1503,2025-06-07,West,Paid Search
+1504,2025-04-15,Midwest,Paid Search
+1505,2025-03-06,Northeast,Organic Search
+1506,2025-05-05,Midwest,Email
+1507,2025-08-22,Northeast,Paid Search
+1508,2025-02-03,Northeast,Paid Social
+1509,2025-10-11,Northeast,Paid Search
+1510,2025-04-14,West,Paid Search
+1511,2025-04-20,West,Referral
+1512,2025-07-06,South,Paid Search
+1513,2025-01-07,Northeast,Paid Social
+1514,2025-07-04,West,Email
+1515,2025-04-15,Northeast,Organic Search
+1516,2025-06-10,West,Organic Search
+1517,2025-03-11,Northeast,Paid Social
+1518,2025-04-07,West,Organic Search
+1519,2025-09-20,West,Organic Search
+1520,2025-01-20,West,Email
+1521,2025-07-30,Northeast,Organic Search
+1522,2025-10-22,South,Email
+1523,2025-01-30,Midwest,Organic Search
+1524,2025-11-06,West,Referral
+1525,2025-02-26,West,Email
+1526,2025-10-14,Northeast,Email
+1527,2025-08-23,Midwest,Organic Search
+1528,2025-04-07,Northeast,Paid Social
+1529,2025-06-29,West,Organic Search
+1530,2025-06-25,Midwest,Organic Search
+1531,2025-01-28,South,Paid Social
+1532,2025-08-21,Northeast,Paid Social
+1533,2025-04-08,Midwest,Organic Search
+1534,2025-03-10,West,Organic Search
+1535,2025-10-05,Midwest,Paid Search
+1536,2025-11-15,Northeast,Organic Search
+1537,2025-04-26,West,Paid Social
+1538,2025-03-12,Northeast,Organic Search
+1539,2025-02-13,Midwest,Paid Search
+1540,2025-10-22,Midwest,Organic Search
+1541,2025-02-08,Midwest,Email
+1542,2025-08-22,South,Paid Social
+1543,2025-02-23,Northeast,Email
+1544,2025-05-21,Midwest,Paid Social
+1545,2025-04-05,Midwest,Email
+1546,2025-09-07,Northeast,Referral
+1547,2025-08-01,West,Organic Search
+1548,2025-05-03,South,Paid Search
+1549,2025-07-14,South,Paid Search
+1550,2025-05-22,Midwest,Paid Search
+1551,2025-08-15,West,Organic Search
+1552,2025-11-13,West,Organic Search
+1553,2025-02-06,Northeast,Referral
+1554,2025-07-21,West,Email
+1555,2025-04-19,Northeast,Email
+1556,2025-01-24,Northeast,Paid Search
+1557,2025-04-13,West,Email
+1558,2025-05-26,West,Paid Search
+1559,2025-09-12,West,Referral
+1560,2025-06-04,Midwest,Email
+1561,2025-08-28,South,Paid Social
+1562,2025-04-27,West,Paid Social
+1563,2025-07-18,Midwest,Referral
+1564,2025-07-31,Northeast,Referral
+1565,2025-02-03,Northeast,Paid Search
+1566,2025-10-02,West,Paid Search
+1567,2025-05-05,Northeast,Organic Search
+1568,2025-05-18,Northeast,Email
+1569,2025-09-05,West,Paid Search
+1570,2025-04-01,Midwest,Paid Search
+1571,2025-07-26,Midwest,Email
+1572,2025-05-08,Midwest,Email
+1573,2025-04-20,Northeast,Organic Search
+1574,2025-08-21,Midwest,Paid Social
+1575,2025-11-06,Midwest,Paid Social
+1576,2025-01-22,Northeast,Paid Search
+1577,2025-03-24,West,Organic Search
+1578,2025-10-30,Northeast,Email
+1579,2025-02-24,South,Paid Search
+1580,2025-02-07,West,Organic Search
+1581,2025-06-26,South,Email
+1582,2025-02-26,Midwest,Organic Search
+1583,2025-07-07,West,Organic Search
+1584,2025-07-19,West,Email
+1585,2025-01-15,South,Email
+1586,2025-03-30,West,Referral
+1587,2025-07-12,West,Paid Search
+1588,2025-01-13,South,Paid Social
+1589,2025-05-24,Midwest,Paid Search
+1590,2025-03-20,South,Paid Search
+1591,2025-08-09,Northeast,Email
+1592,2025-05-28,Midwest,Email
+1593,2025-09-06,West,Paid Search
+1594,2025-03-17,Northeast,Organic Search
+1595,2025-06-03,West,Organic Search
+1596,2025-08-11,West,Referral
+1597,2025-09-07,West,Email
+1598,2025-03-27,West,Referral
+1599,2025-05-25,West,Paid Social
+1600,2025-08-27,Northeast,Paid Social
+1601,2025-07-24,South,Paid Search
+1602,2025-06-06,Northeast,Organic Search
+1603,2025-10-04,Midwest,Paid Search
+1604,2025-03-23,Midwest,Paid Search
+1605,2025-08-22,West,Organic Search
+1606,2025-10-02,South,Referral
+1607,2025-03-07,Midwest,Organic Search
+1608,2025-11-15,West,Paid Social
+1609,2025-02-22,West,Referral
+1610,2025-04-04,South,Referral
+1611,2025-05-03,West,Paid Search
+1612,2025-03-04,South,Paid Search
+1613,2025-08-05,West,Paid Search
+1614,2025-09-01,Midwest,Paid Social
+1615,2025-10-24,Midwest,Paid Social
+1616,2025-08-24,West,Paid Search
+1617,2025-06-07,South,Paid Search
+1618,2025-03-05,West,Organic Search
+1619,2025-01-10,West,Paid Search
+1620,2025-01-08,West,Organic Search
+1621,2025-11-17,Northeast,Paid Search
+1622,2025-02-14,Midwest,Organic Search
+1623,2025-03-06,Northeast,Paid Search
+1624,2025-08-21,Midwest,Email
+1625,2025-05-07,Northeast,Paid Social
+1626,2025-01-01,Northeast,Organic Search
+1627,2025-09-19,Northeast,Paid Search
+1628,2025-07-03,West,Referral
+1629,2025-06-22,Midwest,Organic Search
+1630,2025-01-24,Northeast,Email
+1631,2025-05-17,Northeast,Referral
+1632,2025-08-06,West,Paid Search
+1633,2025-08-17,South,Paid Social
+1634,2025-01-29,West,Paid Social
+1635,2025-08-10,Midwest,Organic Search
+1636,2025-06-21,South,Paid Search
+1637,2025-04-16,West,Paid Search
+1638,2025-06-29,West,Organic Search
+1639,2025-02-16,South,Paid Search
+1640,2025-01-06,South,Organic Search
+1641,2025-01-28,Northeast,Referral
+1642,2025-10-23,Northeast,Organic Search
+1643,2025-07-04,Midwest,Organic Search
+1644,2025-07-18,Northeast,Paid Social
+1645,2025-01-06,Northeast,Referral
+1646,2025-08-06,Midwest,Paid Search
+1647,2025-08-03,South,Email
+1648,2025-01-25,Northeast,Email
+1649,2025-03-29,West,Organic Search
+1650,2025-11-12,Midwest,Paid Search
+1651,2025-11-04,West,Paid Search
+1652,2025-01-06,South,Paid Social
+1653,2025-10-02,West,Email
+1654,2025-11-04,West,Email
+1655,2025-01-06,West,Email
+1656,2025-04-28,West,Organic Search
+1657,2025-07-09,Northeast,Referral
+1658,2025-03-30,South,Organic Search
+1659,2025-08-26,West,Organic Search
+1660,2025-10-06,Midwest,Paid Social
+1661,2025-06-23,Northeast,Organic Search
+1662,2025-10-29,Midwest,Email
+1663,2025-04-20,West,Email
+1664,2025-08-20,West,Organic Search
+1665,2025-08-05,Midwest,Paid Social
+1666,2025-03-18,Northeast,Paid Social
+1667,2025-02-13,Northeast,Referral
+1668,2025-11-14,West,Email
+1669,2025-11-17,Northeast,Organic Search
+1670,2025-04-01,Northeast,Paid Search
+1671,2025-02-25,Midwest,Paid Search
+1672,2025-07-18,Northeast,Referral
+1673,2025-07-23,Northeast,Referral
+1674,2025-05-06,South,Referral
+1675,2025-09-20,West,Organic Search
+1676,2025-05-17,Midwest,Organic Search
+1677,2025-06-23,West,Email
+1678,2025-06-03,Midwest,Organic Search
+1679,2025-07-20,Northeast,Paid Social
+1680,2025-06-28,South,Organic Search
+1681,2025-03-14,Midwest,Organic Search
+1682,2025-05-04,Northeast,Paid Search
+1683,2025-05-05,Midwest,Organic Search
+1684,2025-11-08,South,Paid Social
+1685,2025-11-03,Northeast,Referral
+1686,2025-03-02,West,Referral
+1687,2025-06-06,Midwest,Paid Search
+1688,2025-10-07,West,Organic Search
+1689,2025-04-19,West,Paid Social
+1690,2025-09-05,Northeast,Email
+1691,2025-10-04,Midwest,Organic Search
+1692,2025-09-22,Midwest,Organic Search
+1693,2025-08-28,West,Email
+1694,2025-11-06,West,Organic Search
+1695,2025-11-02,South,Organic Search
+1696,2025-07-05,Midwest,Referral
+1697,2025-09-08,South,Paid Social
+1698,2025-10-08,West,Paid Search
+1699,2025-08-12,Northeast,Email
+1700,2025-05-24,Northeast,Email
+1701,2025-07-15,West,Paid Search
+1702,2025-04-02,Northeast,Email
+1703,2025-04-23,Midwest,Paid Social
+1704,2025-06-25,West,Paid Social
+1705,2025-06-21,Northeast,Paid Social
+1706,2025-07-17,Midwest,Paid Search
+1707,2025-10-28,Northeast,Email
+1708,2025-11-12,West,Organic Search
+1709,2025-02-09,South,Organic Search
+1710,2025-03-23,West,Paid Social
+1711,2025-03-21,Midwest,Paid Search
+1712,2025-03-28,Northeast,Paid Social
+1713,2025-01-03,Northeast,Email
+1714,2025-06-02,Midwest,Referral
+1715,2025-09-12,South,Organic Search
+1716,2025-01-24,Midwest,Organic Search
+1717,2025-04-16,Northeast,Email
+1718,2025-04-18,West,Organic Search
+1719,2025-09-22,Northeast,Organic Search
+1720,2025-04-09,Midwest,Paid Search
+1721,2025-09-09,South,Paid Social
+1722,2025-02-28,South,Email
+1723,2025-09-21,Midwest,Organic Search
+1724,2025-01-05,West,Referral
+1725,2025-07-19,West,Paid Search
+1726,2025-01-03,Midwest,Paid Search
+1727,2025-05-22,South,Email
+1728,2025-08-12,West,Organic Search
+1729,2025-08-04,Midwest,Paid Search
+1730,2025-03-26,West,Paid Social
+1731,2025-02-01,West,Paid Search
+1732,2025-09-06,West,Organic Search
+1733,2025-03-16,Northeast,Paid Social
+1734,2025-06-29,South,Paid Search
+1735,2025-09-12,West,Organic Search
+1736,2025-02-20,South,Paid Search
+1737,2025-05-05,South,Email
+1738,2025-10-10,South,Paid Search
+1739,2025-08-23,South,Organic Search
+1740,2025-10-25,South,Paid Search
+1741,2025-06-15,Northeast,Paid Social
+1742,2025-06-19,Midwest,Paid Social
+1743,2025-04-04,South,Paid Social
+1744,2025-09-16,South,Paid Search
+1745,2025-10-13,West,Organic Search
+1746,2025-04-25,Northeast,Organic Search
+1747,2025-03-01,South,Paid Search
+1748,2025-01-24,Midwest,Organic Search
+1749,2025-05-01,Northeast,Paid Social
+1750,2025-11-09,Midwest,Referral
+1751,2025-07-07,Midwest,Paid Social
+1752,2025-08-04,South,Organic Search
+1753,2025-04-11,Midwest,Referral
+1754,2025-05-14,West,Email
+1755,2025-07-19,West,Email
+1756,2025-07-05,West,Paid Social
+1757,2025-01-14,West,Email
+1758,2025-01-22,West,Referral
+1759,2025-08-21,West,Paid Social
+1760,2025-03-05,South,Organic Search
+1761,2025-01-11,South,Paid Social
+1762,2025-03-23,Northeast,Organic Search
+1763,2025-11-04,South,Email
+1764,2025-04-26,Northeast,Paid Search
+1765,2025-03-10,South,Paid Search
+1766,2025-09-15,West,Organic Search
+1767,2025-05-26,West,Paid Social
+1768,2025-03-27,West,Referral
+1769,2025-05-15,South,Referral
+1770,2025-09-05,Northeast,Referral
+1771,2025-10-12,Northeast,Paid Social
+1772,2025-01-16,Northeast,Organic Search
+1773,2025-04-19,Northeast,Email
+1774,2025-09-14,Midwest,Email
+1775,2025-04-15,West,Email
+1776,2025-06-21,Northeast,Referral
+1777,2025-09-23,South,Organic Search
+1778,2025-01-24,Northeast,Paid Search
+1779,2025-05-25,West,Paid Social
+1780,2025-04-20,Midwest,Email
+1781,2025-01-26,West,Paid Search
+1782,2025-03-10,South,Paid Search
+1783,2025-02-05,West,Paid Search
+1784,2025-09-29,South,Paid Social
+1785,2025-03-08,South,Referral
+1786,2025-02-14,West,Email
+1787,2025-01-30,Midwest,Paid Social
+1788,2025-09-19,West,Paid Social
+1789,2025-03-30,West,Paid Search
+1790,2025-07-04,Midwest,Organic Search
+1791,2025-01-15,Northeast,Referral
+1792,2025-06-12,Midwest,Paid Social
+1793,2025-01-22,Northeast,Organic Search
+1794,2025-08-22,South,Paid Search
+1795,2025-01-14,Northeast,Email
+1796,2025-06-24,Northeast,Referral
+1797,2025-01-30,South,Paid Search
+1798,2025-04-27,Northeast,Paid Search
+1799,2025-09-27,Midwest,Paid Search
+1800,2025-07-02,Northeast,Referral

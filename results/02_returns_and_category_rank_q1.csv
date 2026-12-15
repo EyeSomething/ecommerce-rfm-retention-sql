@@ -1,0 +1,5 @@
+category,items_ordered,items_returned,return_rate_pct,gross_revenue,total_refunds,net_item_revenue
+Apparel,1555,300,19.29,176129.0,33448.0,142681.0
+Electronics,1505,128,8.5,156514.0,13390.0,143124.0
+Home Goods,1544,82,5.31,113721.0,6496.0,107225.0
+Accessories,1120,54,4.82,75068.0,3472.0,71596.0
